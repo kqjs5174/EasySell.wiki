@@ -37,3 +37,5 @@ Linux默认在/opt/mcsmanager/web/data/User
 # 请重启
 # 现在用户注册时只能使用已经存在的用户名
 <img width="399" height="824" alt="d3b71921939b8d6226cde5df202b2a13" src="https://github.com/user-attachments/assets/dff2c60a-c27a-44b8-a80d-7153fc01e99a" />
+
+# 通过bcrypt来验证密码功能(未完成)
