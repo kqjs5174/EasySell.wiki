@@ -33,4 +33,4 @@ Linux默认在/opt/mcsmanager/web/data/User
 
 # 如果你都完成了
 # 恭喜你完成对接!
-# 请重启他
+# 请重启
