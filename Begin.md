@@ -1,4 +1,4 @@
-# 去GitHub下载最新的zip
+# 去GitHub下载最新的zip(https://github.com/kqjs5174/Wmp/releases)
 <img width="1241" height="620" alt="c1ef202dc1d7907daf1be30deb485d01" src="https://github.com/user-attachments/assets/b1130668-f358-4f9a-a994-6e2367dbf210" />
 
 # 下载之后解压到一个新文件夹(以windows为例)
