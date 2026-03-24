@@ -4,4 +4,4 @@
 
 ##  1. > 有nodejs的服务器
 
-##  2. > Dty(https://github.com/kqjs5174/Dty)
+##  2. > Dty(https://github.com/kqjs5174/Dty)(但是如果你不打算用支付功能 就不需要 这个功能并不完善 我其实都不用。)
