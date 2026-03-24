@@ -3,7 +3,8 @@
 
 # 下载之后解压到一个新文件夹(以windows为例)
 
-<img width="999" height="580" alt="497b421dbdbab0bf11bd8ae79a39a086" src="https://github.com/user-attachments/assets/4d65136e-a163-485e-95d2-3d71adc58d6d" />
+<img width="1408" height="793" alt="7fff506c2fe71dce26085b761817425a" src="https://github.com/user-attachments/assets/24a40a49-c14e-4f3a-a424-683ba6a739d6" />
+
 
 # windows要安装nodejs 然后使用cmd执行node server.js或npm start来运行
 <img width="1483" height="762" alt="c60b8165fd63174d62cec93c267fe9dd" src="https://github.com/user-attachments/assets/8bfd48ad-88e5-4b72-a323-9da29c6b0805" />
