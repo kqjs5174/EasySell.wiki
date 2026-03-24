@@ -11,7 +11,7 @@
 
 <img width="1483" height="762" alt="5f1026008be94b0600ac8d7a46eab9f6" src="https://github.com/user-attachments/assets/8a7ee05e-e4e1-4cfb-91bb-ef6b5fc1dcd5" />
 
-Linux同理
+# Linux同理
 
 ## 看到这这些提示则是启动成功
 # ****如果失败请确认是否安装了nodejs并配置了环境变量****
