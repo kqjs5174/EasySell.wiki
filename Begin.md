@@ -1,9 +1,10 @@
-# 去GitHub下载最新的zip(https://github.com/kqjs5174/Wmp/releases)
-<img width="1241" height="620" alt="c1ef202dc1d7907daf1be30deb485d01" src="https://github.com/user-attachments/assets/b1130668-f358-4f9a-a994-6e2367dbf210" />
+# 第一步
+### 我将使用Linux系统作为例子
 
-# 下载之后解压到一个新文件夹(以windows为例)
+### 去GitHub下载最新的zip(https://github.com/kqjs5174/Wmp/releases)
 
-<img width="1408" height="793" alt="7fff506c2fe71dce26085b761817425a" src="https://github.com/user-attachments/assets/24a40a49-c14e-4f3a-a424-683ba6a739d6" />
+### 下载之后解压到一个空文件夹
+
 
 
 # windows要安装nodejs 然后使用cmd执行node server.js或npm start来运行
